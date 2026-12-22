@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mayukhjit Chakraborty | Aspiring Machine Learning Engineer</title>
+    <meta name="description" content="Portfolio of Mayukhjit Chakraborty, a Year 12 student in London interested in machine learning and AI. Built with Python, JavaScript, HTML and CSS." />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://mayukhjitchakraborty.tech/" />
+    <meta name="author" content="Mayukhjit Chakraborty" />
+    <meta name="keywords" content="Mayukhjit Chakraborty, portfolio, machine learning engineer, AI, Python, JavaScript, HTML, CSS, PCEP" />
+    <meta name="theme-color" content="#0a0a0a" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mayukhjit Chakraborty | Aspiring Machine Learning Engineer" />
+    <meta property="og:description" content="Portfolio of Mayukhjit Chakraborty, an aspiring machine learning engineer interested in AI." />
+    <meta property="og:image" content="/og.png" />
+    <meta property="og:url" content="https://mayukhjitchakraborty.tech/" />
+    <meta property="og:site_name" content="mayukhjitchakraborty.tech" />
+    <meta property="og:locale" content="en_GB" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mayukhjit Chakraborty | Aspiring Machine Learning Engineer" />
+    <meta name="twitter:description" content="Portfolio of Mayukhjit Chakraborty, an aspiring machine learning engineer interested in AI." />
+    <meta name="twitter:image" content="/og.png" />
+    <meta name="twitter:site" content="@mayukhjitc" />
+    <meta name="twitter:creator" content="@mayukhjitc" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+    <link rel="preconnect" href="https://cdn.openai.com" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="https://cdn.openai.com/common/fonts/openai-sans/v2/OpenAISans-Regular.woff2" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" href="https://cdn.openai.com/common/fonts/openai-sans/v2/OpenAISans-Semibold.woff2" crossorigin />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- SVG Icons -->
+    <svg width="0" height="0" class="svg-hidden" aria-hidden="true">
+      <defs>
+        <symbol id="icon-external" viewBox="0 0 24 24">
+          <path fill="currentColor" d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3z"/>
+          <path fill="currentColor" d="M5 5h6v2H7v10h10v-4h2v6H5z"/>
+        </symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24">
+          <path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5L4 8V6l8 5 8-5v2Z"/>
+        </symbol>
+        <symbol id="icon-copy" viewBox="0 0 24 24">
+          <path fill="currentColor" d="M16 1H6a2 2 0 0 0-2 2v12h2V3h10V1Zm3 4H10a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 16H10V7h9v14Z"/>
+        </symbol>
+        <symbol id="icon-up" viewBox="0 0 24 24">
+          <path fill="currentColor" d="M7.41 15.41 12 10.83l4.59 4.58L18 14l-6-6-6 6 1.41 1.41Z"/>
+        </symbol>
+        <symbol id="icon-github" viewBox="0 0 24 24">
+          <path fill="currentColor" d="M12 2C6.48 2 2 6.58 2 12.26c0 4.5 2.87 8.31 6.85 9.66.5.1.69-.22.69-.49 0-.24-.01-.87-.01-1.71-2.79.62-3.38-1.37-3.38-1.37-.46-1.2-1.12-1.52-1.12-1.52-.92-.64.07-.63.07-.63 1.02.07 1.55 1.07 1.55 1.07.9 1.58 2.36 1.12 2.94.86.09-.67.35-1.12.63-1.38-2.23-.26-4.57-1.14-4.57-5.09 0-1.13.39-2.05 1.03-2.78-.1-.26-.45-1.31.1-2.73 0 0 .85-.28 2.79 1.06A9.32 9.32 0 0 1 12 7.06c.86 0 1.73.12 2.54.35 1.93-1.34 2.78-1.06 2.78-1.06.56 1.42.21 2.47.1 2.73.64.73 1.03 1.65 1.03 2.78 0 3.96-2.34 4.82-4.58 5.08.36.32.68.93.68 1.89 0 1.36-.01 2.45-.01 2.78 0 .27.18.6.69.49A10.09 10.09 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/>
+        </symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 24 24">
+          <path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 1 1 0 3.5a2.5 2.5 0 0 1 4.98 0ZM.5 8.5h4.9V24H.5V8.5Zm7.5 0h4.7v2.1h.1c.7-1.3 2.5-2.7 5.1-2.7 5.5 0 6.5 3.6 6.5 8.2V24h-4.9v-7.1c0-1.7 0-3.9-2.4-3.9s-2.8 1.9-2.8 3.8V24H8V8.5Z"/>
+        </symbol>
+      </defs>
+    </svg>
+    <a href="#home" class="skip-link">Skip to main content</a>
+    <div id="toast" aria-live="polite" aria-atomic="true"></div>
+
+    <header>
+      <div class="container nav" aria-label="Primary">
+        <a class="brand" href="#home" aria-label="Go to top">
+          <span class="dot" aria-hidden="true"></span>
+          <span>Mayukhjit&nbsp;Chakraborty</span>
+        </a>
+        <nav>
+          <ul>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#vision">Vision</a></li>
+            <li><a href="#why">Why me?</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#music">Music</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="container">
+          <div class="kicker">
+            <span class="kicker-item">Aspiring Machine Learning Engineer</span>
+            <span class="kicker-sep" aria-hidden="true">·</span>
+            <span class="kicker-item">Based in London, UK</span>
+            <span class="kicker-sep" aria-hidden="true">·</span>
+            <span class="kicker-item">Age <span id="age">-</span></span>
+            <span class="kicker-sep" aria-hidden="true">·</span>
+            <span class="kicker-item">Year 12 student</span>
+          </div>
+          <h1 class="title">I build thoughtful <span class="accent">web apps</span>.</h1>
+          <p class="subtitle">I am a Year 12 student in London, UK. I study A levels in Maths, Further Maths, Physics and Chemistry, and I want to study Computer Science at university. I build small, useful software with Python, JavaScript, HTML and CSS.</p>
+
+          <div class="availability">
+            <span class="badge"><span class="dot" aria-hidden="true"></span> <span>Open to internships and project work</span></span>
+          </div>
+          <div class="cta">
+            <a class="btn primary" href="#projects">View Projects <svg class="icon" aria-hidden="true"><use href="#icon-external"/></svg></a>
+            <button class="btn ghost" id="copyEmail" aria-label="Copy email to clipboard">Copy Email <svg class="icon" aria-hidden="true"><use href="#icon-copy"/></svg></button>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="container">
+        <div class="section-head">
+          <h2 class="section-title">About me</h2>
+          <p class="section-desc">A short intro to me and what I do.</p>
+        </div>
+        <article class="card about-card">
+          <div class="about-media">
+            <img src="mayuheadshot.jpg" alt="Portrait of Mayukhjit Chakraborty" width="100" height="100" loading="lazy" decoding="async" />
+          </div>
+          <div>
+            <p class="subtitle about-subtitle">I am a Year 12 student in London, UK and I want to work in machine learning. I play music and I build tools that help students and creators.</p>
+            <p class="about-description">I study Maths, Further Maths, Physics and Chemistry at A level, and I plan to study Computer Science at university. I am PCEP certified in Python. Right now I am learning machine learning and building projects like SigmaMath, a free maths revision site.</p>
+            <div class="badges">
+              <span class="badge"><span class="dot" aria-hidden="true"></span> PCEP Certified · Python</span>
+            </div>
+            <div class="cta about-cta">
+              <a class="btn ghost" href="https://www.linkedin.com/in/mayukhjitchakraborty/" target="_blank" rel="noopener" aria-label="Open my LinkedIn profile">
+                LinkedIn <svg class="icon" aria-hidden="true"><use href="#icon-linkedin"/></svg>
+              </a>
+              <a class="btn ghost link-underline" href="#vision">Read the vision</a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section id="projects" class="container">
+        <div class="section-head">
+          <h2 class="section-title">Projects</h2>
+          <p class="section-desc">Selected work that has been shipped and used in practice.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <a class="thumb-link" href="https://sigmamath.me" target="_blank" rel="noopener" aria-label="Visit SigmaMath">
+              <div class="thumb">
+                <img class="logo logo-sigmamath" src="sigmamath-logo.svg" alt="SigmaMath logo" width="96" height="96" loading="lazy" />
+              </div>
+            </a>
+            <h3><a class="link-underline" href="https://sigmamath.me" target="_blank" rel="noopener">SigmaMath <svg class="icon" aria-hidden="true"><use href="#icon-external"/></svg></a></h3>
+            <p>A free quickfire revision site for A level Maths. It covers Pure Maths, Statistics and Mechanics with 67 topics, generates unlimited practice questions, and shows worked solutions one step at a time. Progress is saved in your browser, and you do not need an account.</p>
+            <div class="tags">
+              <span class="tag">Education</span>
+              <span class="tag">Maths</span>
+              <span class="tag">Web App</span>
+              <span class="tag">Open Source</span>
+            </div>
+            <p class="project-note">Open source, free to use and not for profit. Source on <a class="link-underline" href="https://github.com/friendcodes/sigmamath/" target="_blank" rel="noopener">GitHub</a>.</p>
+          </article>
+          <article class="card">
+            <a class="thumb-link" href="https://subscriberlytics.vercel.app/" target="_blank" rel="noopener" aria-label="Visit Subscriberlytics">
+              <div class="thumb">
+                <svg class="logo logo-subscriberlytics" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" width="72" height="72" aria-hidden="true">
+                  <circle cx="60" cy="60" r="46" fill="none" stroke="#ffffff" stroke-width="3"/>
+                  <text x="60" y="60" text-anchor="middle" dominant-baseline="middle" font-family="OpenAI Sans, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">S</text>
+                </svg>
+              </div>
+            </a>
+            <h3><a class="link-underline" href="https://subscriberlytics.vercel.app/" target="_blank" rel="noopener">Subscriberlytics <svg class="icon" aria-hidden="true"><use href="#icon-external"/></svg></a></h3>
+            <p>A free subscription tracker that shows what you really spend and what each service costs per use. It has charts, 30+ currencies, export and import, dark mode and offline use as an app. All data stays in your browser.</p>
+            <div class="tags">
+              <span class="tag">Analytics</span>
+              <span class="tag">PWA</span>
+              <span class="tag">Finance</span>
+              <span class="tag">Open Source</span>
+            </div>
+            <p class="project-note">Open source, free to use and not for profit. Source on <a class="link-underline" href="https://github.com/friendcodes/subscriberlytics" target="_blank" rel="noopener">GitHub</a>.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="vision" class="container">
+        <div class="section-head">
+          <h2 class="section-title">Vision</h2>
+          <p class="section-desc">What I want to work on with machine learning and AI.</p>
+        </div>
+        <article class="card">
+          <h3>Machine learning for music</h3>
+          <p class="subtitle">I want to use machine learning to help with composition, arrangement and production, while the artist stays in control.</p>
+          <ul>
+            <li>Tools that help with harmonies, counter melodies and rhythm ideas.</li>
+            <li>Help with sound design, mixing and keeping a session organised.</li>
+            <li>Training data used with permission, with clear credits.</li>
+          </ul>
+          <p>The aim is a studio helper that takes away the boring parts so musicians can focus on the music. If you work on machine learning for music, audio, creative AI or credits for artists, I would like to collaborate.</p>
+          <div class="cta">
+            <a class="btn primary" href="#contact">Collaborate</a>
+            <a class="btn ghost link-underline" href="mailto:mayukhjit.chakraborty@gmail.com">Email me your thoughts</a>
+          </div>
+        </article>
+      </section>
+
+      <section id="why" class="container">
+        <div class="section-head">
+          <h2 class="section-title">Why me?</h2>
+          <p class="section-desc">How I work and what I am still learning.</p>
+        </div>
+        <article class="card">
+          <h3>Working approach</h3>
+          <p class="subtitle">I work steadily, learn fast and care about clear, reliable work.</p>
+          <div class="table-wrapper">
+            <table class="pros-cons-table">
+              <thead>
+                <tr>
+                  <th>Pros</th>
+                  <th>Cons</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>I learn quickly, work steadily, and respond well to feedback</td>
+                  <td>I am still in school, so reply times can vary during the day</td>
+                </tr>
+                <tr>
+                  <td>Good base in Python, JavaScript, HTML and CSS, and I am learning machine learning and AI</td>
+                  <td>Limited formal corporate experience so far</td>
+                </tr>
+                <tr>
+                  <td>I care about testing, accessibility, speed and clear docs</td>
+                  <td>I ask questions often because I prefer to understand the work properly</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="cta">
+            <a class="btn primary" href="#contact">Let's work together</a>
+            <a class="btn ghost link-underline" href="https://github.com/friendcodes/" target="_blank" rel="noopener">See code on GitHub</a>
+          </div>
+        </article>
+      </section>
+
+      <section id="skills" class="container">
+        <div class="section-head">
+          <h2 class="section-title">Skills</h2>
+          <p class="section-desc">Modern, pragmatic tools. Strong fundamentals. Always learning.</p>
+        </div>
+        <div class="skills-container">
+          <div class="skill-category">
+            <h3 class="skills-category-title">Languages</h3>
+            <div class="chips">
+              <span class="chip">Python</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">HTML5</span>
+              <span class="chip">CSS3</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3 class="skills-category-title">Currently Learning</h3>
+            <div class="chips">
+              <span class="chip">Machine Learning</span>
+              <span class="chip">Artificial Intelligence</span>
+              <span class="chip">Data Analysis</span>
+              <span class="chip">Algorithmic Thinking</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3 class="skills-category-title">Tools &amp; DevOps</h3>
+            <div class="chips">
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+              <span class="chip">GitHub Actions</span>
+              <span class="chip">Netlify</span>
+              <span class="chip">Vercel</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3 class="skills-category-title">Core Strengths</h3>
+            <div class="chips">
+              <span class="chip">Problem Solving</span>
+              <span class="chip">Accessibility (WCAG 2.1)</span>
+              <span class="chip">Performance Optimization</span>
+              <span class="chip">Responsive Design</span>
+              <span class="chip">UI/UX Design</span>
+              <span class="chip">Technical Writing</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="achievements" class="container">
+        <div class="section-head">
+          <h2 class="section-title">Achievements</h2>
+          <p class="section-desc">Some things I have done so far.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>Grade 9 in All GCSE Subjects</h3>
+            <p>Achieved Grade 9 in all GCSE subjects in 2026.</p>
+          </article>
+          <article class="card">
+            <h3>PCEP Python Certified</h3>
+            <p>Earned the PCEP certificate from the Python Institute. It tests entry level Python programming skills.</p>
+          </article>
+          <article class="card">
+            <h3>Harvard CS50 Courses Completed</h3>
+            <p>Completed CS50x and CS50P from Harvard University via edX, covering computer science fundamentals and Python programming.</p>
+          </article>
+          <article class="card">
+            <h3>Projects Used by Real People</h3>
+            <p>I built and shipped SigmaMath and Subscriberlytics. SigmaMath is a free revision site for A level Maths, and Subscriberlytics is a free subscription tracker. Both are open source and not for profit.</p>
+          </article>
+          <article class="card">
+            <h3>Self Taught Developer</h3>
+            <p>Learned web development by myself while at school. Built complete projects without a bootcamp or a degree.</p>
+          </article>
+          <article class="card">
+            <h3>Design and Code</h3>
+            <p>I can design clean interfaces and then build them myself.</p>
+          </article>
+          <article class="card">
+            <h3>Open Source Work</h3>
+            <p>I share my projects on GitHub with public code and docs.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="profile" class="container">
+        <div class="section-head">
+          <h2 class="section-title">Profile</h2>
+          <p class="section-desc">School, exams and work experience.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>Personal Profile</h3>
+            <p>I am a Year 12 student at a grammar school in London, UK. I study A levels in Maths, Further Maths, Physics and Chemistry, and I want to study Computer Science at university. I have a full attendance record and I do well in my studies. I also play music, volunteer and take part in work experience programmes when I can.</p>
+          </article>
+          <article class="card">
+            <h3>Fun Facts</h3>
+            <ul>
+              <li>I live in London, Great Britain, and I am Indian by nationality.</li>
+              <li>I speak Bengali and English, and I know a bit of German.</li>
+              <li>I move between school, code, and music most weeks.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Academics</h3>
+            <ul>
+              <li>Year 12. Studying A levels in Maths, Further Maths, Physics and Chemistry.</li>
+              <li>Plan to study Computer Science at university.</li>
+              <li>Achieved Grade 9 in all GCSE subjects in 2026.</li>
+              <li>Awarded Highest Achiever for full attendance and a clean record.</li>
+              <li>Student of the Year in Mathematics, Physics, Philosophy and German.</li>
+              <li>Silver Medal in the Junior Physics Olympiad and a good result in the UKMT Maths Challenge.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Extracurricular Activities</h3>
+            <ul>
+              <li>Distinction in all ABRSM graded exams and ARSM Level 4 Music Diploma for Western flute.</li>
+              <li>Award winning flautist with performances at UK venues.</li>
+              <li>Plays several instruments and performs in orchestras.</li>
+              <li>Distinction in LAMDA Public Speaking across all grades.</li>
+              <li>Form Captain and volunteer for the Wings of Hope charity.</li>
+              <li>Music composer for short film and large events.</li>
+              <li>Built an audience for my music, with over 1.2 million views and 100,000 plus streams.</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Work Experience</h3>
+            <p>Outside school I look for chances to use what I learn in real settings.</p>
+            <ul>
+              <li>Earned Bronze CREST Award and Bronze and Silver Industrial Cadets Awards through work experiences at Virgin Media and Avantor.</li>
+              <li>Taking part in the Fantasy Wings programme to build a deeper understanding of aviation technology and the wider industry.</li>
+              <li>Completed one week in person at Guy's and St Thomas' Hospital in Central London.</li>
+              <li>Served as the Newham Music Youth Ambassador, promoting music learning and encouraging younger students to take part in cultural activity.</li>
+              <li>Completed online work experience in banking, law, technology, aviation, healthcare, customer support, and cybersecurity through organisations including Goldman Sachs, Citi, A&amp;O Sherman, Lloyds Bank, Clifford Chance, Tata Consultancy Services, Barclays, British Airways, NHS England, mydentist, Marriott International, and Amazon.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="certifications" class="container">
+        <div class="section-head">
+          <h2 class="section-title">Certifications</h2>
+          <p class="section-desc">Courses and certificates, grouped by who issued them.</p>
+        </div>
+        <nav class="cert-nav" aria-label="Certification categories">
+          <a href="#cert-courses">Courses</a>
+          <a href="#cert-ai">AI &amp; Product</a>
+          <a href="#cert-cloud">Cloud &amp; Productivity</a>
+          <a href="#cert-security">Security &amp; Privacy</a>
+          <a href="#cert-data">Data &amp; Development</a>
+          <a href="#cert-other">Other</a>
+        </nav>
+        <div class="certifications-layout">
+          <article class="card cert-group" id="cert-courses">
+            <h3>Courses</h3>
+            <div class="cert-list">
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/harvard.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>Harvard University · edX</strong><span>CS50x: Introduction to Computer Science</span></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/harvard.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>Harvard University · edX</strong><span>CS50P: Introduction to Programming with Python</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="card cert-group" id="cert-ai">
+            <h3>AI &amp; Product Thinking</h3>
+            <div class="cert-list">
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/imperial.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>Imperial College London</strong><span>Advanced Creative Thinking and AI</span></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/maryland.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>University of Maryland</strong><span>AI and Career Empowerment</span></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/google.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>Google</strong><span>AI Essentials Certification</span></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/oxford.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>University of Oxford</strong><span>AI Foundations for Business Professionals</span></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/stanford.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>Stanford University</strong><span>AI in Healthcare</span></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/cambridge.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>University of Cambridge</strong><span>Ethical AI: AI Essentials for Everyone</span></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/bcg.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>BCG X</strong><span>Generative AI</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="card cert-group" id="cert-cloud">
+            <h3>Cloud &amp; Productivity</h3>
+            <div class="cert-list">
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/aws.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>Amazon Web Services</strong><span>AWS AI Practitioner, AWS Technical Essentials</span></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/google.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>Google</strong><span>Workspace Administrator Certification</span></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/iitb.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>IIT Bombay</strong><span>Introduction to the Internet of Things</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="card cert-group" id="cert-security">
+            <h3>Security &amp; Privacy</h3>
+            <div class="cert-list">
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/ibm.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>IBM / SkillUp</strong><span>AI Literacy, Cybersecurity Fundamentals, Introduction to Ethical Hacking Principles</span></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/deloitte.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>Deloitte</strong><span>Cyber Security</span></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/microsoft.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>Microsoft</strong><span>Cybersecurity and Privacy</span></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/dla.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>DLA Piper</strong><span>Global Cyber with Data Privacy</span></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/cisco.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>Cisco</strong><span>Introduction to Cybersecurity</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="card cert-group" id="cert-data">
+            <h3>Data &amp; Development</h3>
+            <div class="cert-list">
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/python.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>Python Institute</strong><span>PCEP: Certified Entry Level Python Programmer</span></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/meta.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>Meta</strong><span>Introduction to Data Analytics</span></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/datacamp.ico" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>DataCamp</strong><span>Intro to Python</span></div>
+              </div>
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/hackerrank.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>HackerRank</strong><span>Python Basics</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="card cert-group" id="cert-other">
+            <h3>Other</h3>
+            <div class="cert-list">
+              <div class="cert-item">
+                <div class="cert-logo"><img src="logos/yale.png" alt="" width="40" height="40" /></div>
+                <div class="cert-copy"><strong>Yale University</strong><span>Rocket Science for Everyone</span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="music" class="container">
+        <div class="section-head">
+          <h2 class="section-title">Music</h2>
+          <p class="section-desc">Music I make, play and share, kept apart from the coding side.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>Audience Growth</h3>
+            <p>Built an audience for my music with regular releases and steady growth, with over 1.2 million views and 100,000 plus streams.</p>
+          </article>
+          <article class="card">
+            <h3>Performance</h3>
+            <p>Distinction in all ABRSM graded exams and the ARSM Level 4 Music Diploma for Western flute. I have performed as an award winning flautist at UK venues.</p>
+          </article>
+          <article class="card">
+            <h3>Composition and Leadership</h3>
+            <p>Composer for short films and large events, I play several instruments, and I perform in orchestras. I am also a Newham Music Youth Ambassador.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="resume" class="container">
+        <div class="section-head">
+          <h2 class="section-title">Professional Summary</h2>
+          <p class="section-desc">A short summary for my CV.</p>
+        </div>
+        <article class="card">
+          <h3>Summary</h3>
+          <p class="subtitle">Year 12 student in London. I study Maths, Further Maths, Physics and Chemistry, and I want to study Computer Science at university. I am PCEP certified in Python, I am learning machine learning, and I build projects like SigmaMath and Subscriberlytics.</p>
+          <div class="badges">
+            <span class="badge-tech">Python</span>
+            <span class="badge-tech">Machine Learning</span>
+            <span class="badge-tech">Web</span>
+            <span class="badge-tech">Open Source</span>
+          </div>
+
+          <h3 class="resume-section-title">Experience</h3>
+          <div class="timeline">
+            <div>
+              <div class="timeline-item-header">
+                <strong>Independent Developer</strong>
+                <span class="timeline-item-meta">2022 to present · London, UK</span>
+              </div>
+              <ul class="timeline-item-list">
+                <li>Built responsive websites with HTML, CSS and JavaScript.</li>
+                <li>Used Python for scripts and small projects, and built SigmaMath, a free maths revision site.</li>
+                <li>Fixed accessibility, speed and reduced motion issues in my own projects.</li>
+              </ul>
+            </div>
+            <div>
+              <div class="timeline-item-header">
+                <strong>Highlighted Projects</strong>
+                <span class="timeline-item-meta">See Projects section above</span>
+              </div>
+              <ul class="timeline-item-list">
+                <li><strong>SigmaMath</strong>: free quickfire revision site for A level Maths, open source and not for profit.</li>
+                <li><strong>Subscriberlytics</strong>: free subscription tracker with offline support and currency conversion, open source and not for profit.</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3 class="resume-section-title">Education</h3>
+          <ul>
+            <li><strong>Year 12 student</strong> in London, UK. Studying A levels in Maths, Further Maths, Physics and Chemistry.</li>
+            <li><strong>University plan</strong>: study Computer Science.</li>
+            <li><strong>Harvard University (edX)</strong>: CS50x Introduction to Computer Science and CS50P Introduction to Programming with Python.</li>
+            <li><strong>Python Institute</strong>: PCEP Certified Entry Level Python Programmer.</li>
+          </ul>
+
+          <h3 class="resume-section-title">Technical Skills</h3>
+          <div class="chips">
+            <span class="chip">Python</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">HTML5</span>
+            <span class="chip">CSS3</span>
+            <span class="chip">Git</span>
+            <span class="chip">GitHub</span>
+            <span class="chip">Netlify</span>
+            <span class="chip">Vercel</span>
+            <span class="chip">Machine Learning (learning)</span>
+          </div>
+
+          <h3 class="resume-section-title">Hobbies &amp; Interests</h3>
+          <ul>
+            <li>Hackathons and coding events, plus small side projects when I have time.</li>
+            <li>Machine learning and AI, mainly tools for music and revision.</li>
+            <li>Music, and tools that help musicians make and share their work.</li>
+          </ul>
+
+          <div class="cta">
+            <a class="btn primary" href="#contact">Contact</a>
+            <a class="btn ghost link-underline" href="#projects">Projects</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="container foot">
+        <div>
+          <strong>Let's build something thoughtful and effective.</strong>
+          <div>Contact: <a class="link-underline accent-link" id="emailLink" href="mailto:mayukhjit.chakraborty@gmail.com">mayukhjit.chakraborty@gmail.com <svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg></a></div>
+          <div class="handmade">Open to collaborations, internships, and interesting work.</div>
+        </div>
+        <div class="cta">
+          <a class="btn ghost" href="https://github.com/friendcodes/" target="_blank" rel="noopener" aria-label="Open GitHub profile">GitHub <svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg></a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/mayukhjitchakraborty/" target="_blank" rel="noopener" aria-label="Open LinkedIn profile">LinkedIn <svg class="icon" aria-hidden="true"><use href="#icon-linkedin"/></svg></a>
+          <a class="btn primary" href="#home" aria-label="Back to top">Back to top <svg class="icon" aria-hidden="true"><use href="#icon-up"/></svg></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
