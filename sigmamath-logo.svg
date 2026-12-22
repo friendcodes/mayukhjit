@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SigmaMath logo">
-  <rect width="64" height="64" rx="18" fill="#6c4bf4"/>
-  <text x="32" y="46" font-size="42" font-family="Georgia, 'Times New Roman', serif" font-weight="700" text-anchor="middle" fill="#fff">&#8721;</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" aria-label="SigmaMath logo" role="img" viewBox="0 0 64 64"><rect width="64" height="64" fill="#6c4bf4" rx="18"/><text x="32" y="46" fill="#fff" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" text-anchor="middle">∑</text></svg>
