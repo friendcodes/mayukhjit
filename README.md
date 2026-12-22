@@ -1,53 +1,50 @@
-# Mayukhjit Chakraborty portfolio
+# My Portfolio
 
-Live site: https://mayukhjitchakraborty.tech/
+This is my personal portfolio. I made it to share a bit about myself, the things I build, what I am learning and the work I have done so far.
 
-## Overview
+## How I built it
 
-Single page portfolio built with plain HTML, CSS and JavaScript. No frameworks and no build step.
+I built the site with HTML, CSS and JavaScript. I kept it simple and used no frameworks or build tools.
 
-Features:
+I started with the page structure in `index.html`. I split the content into sections for my introduction, projects, interests, skills, achievements, education, certificates, music and contact details.
 
-- Clean, minimal layout for phones, tablets and large screens
-- Smooth anchor links and active nav highlight
-- Copy email button with a short confirmation message
-- Certifications grouped by topic, with a logo for each organisation
-- SEO, Open Graph and Twitter metadata
+I used `styles.css` to control the look of the site. I chose a dark background with light text and a warm accent colour. I added cards, buttons, small labels and a layout that adjusts to different screen sizes. I also added visible keyboard focus styles and support for reduced motion.
 
-## Projects shown
+I used `script.js` for the small parts that need JavaScript. It updates the active navigation link as I scroll, works out the age shown on the page and lets visitors copy my email address. The script does not need any extra packages.
 
-- SigmaMath (https://sigmamath.me): free quickfire revision site for A level Maths. Open source and not for profit.
-- Subscriberlytics (https://subscriberlytics.vercel.app/): free subscription tracker. Open source and not for profit.
+## What is on the site
 
-GitHub profile: https://github.com/friendcodes/
+* An introduction and a short profile
+* My projects, including SigmaMath and Subscriberlytics
+* My interests in machine learning, music and software
+* My skills and achievements
+* My courses and certificates
+* A summary of my education and experience
+* Links to contact me and find my work
 
-## Local development
+## Project files
 
-No build required. Open `index.html` in a browser. For best results, serve over a local server:
+* `index.html` contains the page content and structure
+* `styles.css` contains the colours, layout and responsive styles
+* `script.js` contains the interactive features
+* `favicon.svg` is the browser tab icon
+* `sigmamath-logo.svg` is the SigmaMath logo used in the projects section
+* `mayuheadshot.jpg` is my profile photo
+* `logos/` contains the images used beside my certificates
+* `CNAME` contains the custom domain setting for the site
+
+## Run it locally
+
+There is no build step. I can open `index.html` in a browser to view the site.
+
+For a local server, I can run
 
 ```bash
 python -m http.server 8080
 ```
 
-Then visit http://localhost:8080
+Then I can open `http://localhost:8080` in my browser.
 
-## Deployment
+## Updates
 
-Static hosting (Cloudflare Pages, GitHub Pages, Netlify, Vercel). Publish the repository root.
-
-## Accessibility
-
-- Keyboard support for links and buttons
-- Visible focus styles and aria labels
-- Reduced motion support through `prefers-reduced-motion`
-
-## Assets
-
-- `mayuheadshot.jpg`: profile photo
-- `sigmamath-logo.svg`: SigmaMath logo from the site favicon
-- `favicon.svg`: site icon
-- `logos/`: logos for the certifications, from Wikimedia Commons and the DataCamp site icon. These belong to their owners and are used only to identify each organisation.
-
-## License
-
-Copyright Mayukhjit Chakraborty. All rights reserved.
+I plan to keep adding to the portfolio as I finish projects, learn new things and gain more experience.
