@@ -35,15 +35,15 @@ I used `script.js` for the small parts that need JavaScript. It updates the acti
 
 ## Run it locally
 
-There is no build step. I can open `index.html` in a browser to view the site.
+There is no build step. Open `index.html` in a browser to view the site.
 
-For a local server, I can run
+For a local server, you can run
 
 ```bash
 python -m http.server 8080
 ```
 
-Then I can open `http://localhost:8080` in my browser.
+Then open `http://localhost:8080` in a browser.
 
 ## Updates
 
