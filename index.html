@@ -87,6 +87,7 @@
 
     <main id="home">
       <section class="hero">
+        <canvas id="heroCanvas" aria-hidden="true"></canvas>
         <div class="container">
           <div class="kicker">
             <span class="kicker-item">Aspiring Machine Learning Engineer</span>
@@ -97,7 +98,7 @@
             <span class="kicker-sep" aria-hidden="true">·</span>
             <span class="kicker-item">Year 12 student</span>
           </div>
-          <h1 class="title">I build thoughtful <span class="accent">web apps</span>.</h1>
+          <h1 class="title" aria-label="I build thoughtful web apps.">I build thoughtful <span id="typer" class="typer" aria-hidden="true"><span id="typerText" class="typer-text"></span><span class="caret"></span></span>.</h1>
           <p class="subtitle">I am a Year 12 student in London, UK. I study A levels in Maths, Further Maths, Physics and Chemistry, and I want to study Computer Science at university. I build small, useful software with Python, JavaScript, HTML and CSS.</p>
 
           <div class="availability">
@@ -285,6 +286,16 @@
               <span class="chip">Responsive Design</span>
               <span class="chip">UI/UX Design</span>
               <span class="chip">Technical Writing</span>
+            </div>
+          </div>
+        </div>
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <div class="marquee-group">
+              <span>Python</span><i>✦</i><span>JavaScript</span><i>✦</i><span>HTML5</span><i>✦</i><span>CSS3</span><i>✦</i><span>Machine Learning</span><i>✦</i><span>Open Source</span><i>✦</i><span>Problem Solving</span><i>✦</i><span>Music</span><i>✦</i>
+            </div>
+            <div class="marquee-group">
+              <span>Python</span><i>✦</i><span>JavaScript</span><i>✦</i><span>HTML5</span><i>✦</i><span>CSS3</span><i>✦</i><span>Machine Learning</span><i>✦</i><span>Open Source</span><i>✦</i><span>Problem Solving</span><i>✦</i><span>Music</span><i>✦</i>
             </div>
           </div>
         </div>
@@ -522,6 +533,7 @@
           <h2 class="section-title">Music</h2>
           <p class="section-desc">Music I make, play and share, kept apart from the coding side.</p>
         </div>
+        <div class="wave" id="musicWave" aria-hidden="true"></div>
         <div class="grid">
           <article class="card">
             <h3>Audience Growth</h3>
